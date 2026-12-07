@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เค้ามาง้ออ้วนน ❤️</title>
+  <meta name="description" content="เว็บไซต์เล็ก ๆ ที่ตั้งใจทำขึ้นมาให้อ้วนโดยเฉพาะ" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Image Layer (optional from Admin Theme) -->
+  <div id="bg-image-layer" class="bg-image-layer" aria-hidden="true"></div>
+
+  <!-- Soft Ambient Glow & Minimal Botanical Borders -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--one"></div>
+    <div class="ambient-orb ambient-orb--two"></div>
+  </div>
+  <div id="corner-tl" class="corner-floral corner-floral--tl" aria-hidden="true"></div>
+  <div id="corner-br" class="corner-floral corner-floral--br" aria-hidden="true"></div>
+
+  <!-- Loading Animation -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite">
+    <div id="preloader-heart" class="preloader__heart" aria-hidden="true"></div>
+    <p class="preloader__text">กำลังจัดเตรียมของขวัญชิ้นเล็ก ๆ ให้อ้วน...</p>
+    <div class="preloader__bar" aria-hidden="true">
+      <div class="preloader__fill"></div>
+    </div>
+  </div>
+
+  <!-- Draft Preview Banner (shown only in ?preview=draft mode) -->
+  <div id="preview-banner" class="preview-banner" hidden>
+    <span>✨ โหมดดูตัวอย่างฉบับร่าง (ยังไม่เผยแพร่จริง)</span>
+  </div>
+
+  <!-- Top Navigation & Controls -->
+  <header class="topbar">
+    <div class="topbar__group">
+      <button
+        type="button"
+        id="music-toggle-btn"
+        class="pill-btn"
+        aria-pressed="false"
+        title="เปิดหรือปิดเพลงบรรเลงเบา ๆ"
+      >
+        <span class="music-icon-slot"></span>
+        <span class="pill-btn__label">เปิดเพลงคลอ</span>
+      </button>
+    </div>
+
+    <nav id="step-nav" class="step-nav" aria-label="แถบนำทางแต่ละหน้า"></nav>
+
+    <div class="topbar__group">
+      <button
+        type="button"
+        id="motion-toggle-btn"
+        class="pill-btn"
+        aria-pressed="false"
+        title="สลับโหมดลดการเคลื่อนไหว"
+      >
+        <span id="motion-icon"></span>
+        <span class="pill-btn__label hide-on-mobile">ลดการเคลื่อนไหว</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Stage -->
+  <main class="app-shell">
+    <div id="page-stage" class="page-stage"></div>
+  </main>
+
+  <!-- Bottom Back / Next Navigation -->
+  <nav class="bottom-nav" aria-label="เปลี่ยนหน้าก่อนหน้าและถัดไป">
+    <button type="button" id="nav-prev-btn" class="bottom-nav__btn">
+      <span id="nav-prev-icon"></span>
+      <span>ย้อนกลับ</span>
+    </button>
+    <span id="nav-counter" class="bottom-nav__counter">01 / 07</span>
+    <button type="button" id="nav-next-btn" class="bottom-nav__btn">
+      <span>ถัดไป</span>
+      <span id="nav-next-icon"></span>
+    </button>
+  </nav>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="ดูภาพขนาดใหญ่">
+    <button type="button" id="lightbox-close" class="lightbox__close" aria-label="ปิดรูปภาพ">✕</button>
+    <button type="button" id="lightbox-prev" class="lightbox__nav lightbox__nav--prev" aria-label="รูปก่อนหน้า">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" class="lightbox__img" src="" alt="" />
+      <figcaption class="lightbox__caption-wrap">
+        <span id="lightbox-caption" class="lightbox__caption"></span>
+        <span id="lightbox-date" class="lightbox__date"></span>
+      </figcaption>
+    </figure>
+    <button type="button" id="lightbox-next" class="lightbox__nav lightbox__nav--next" aria-label="รูปถัดไป">›</button>
+  </div>
+
+  <!-- Fireworks & Celebration Canvas -->
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
